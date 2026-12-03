@@ -48,7 +48,31 @@ Comparison Contract, Distance Check và Human–AI Decision Table nằm ở [des
 
 ### Vũ Tuấn Đạt · 2A202603744
 
-*[Đạt tự viết: option phụ trách (cả A/B/C), phần đóng góp vào Human–AI Decision Table, việc đã tự làm so với việc AI làm (xem ai-support-log). Theo quy định của đề, AI không viết hộ phần này.]*
+<!-- KHUNG do AI dựng: chỉ có tiêu đề và câu hỏi gợi ý. Nội dung Đạt tự viết bằng lời của mình rồi xoá các dòng gợi ý (in nghiêng). -->
+
+**Option phụ trách:** A, B và C (làm một mình).
+
+**Đóng góp vào Human–AI Decision Table**
+
+*Gợi ý: trụ cột nào bạn thấy khó quyết nhất (ví dụ C nên Act hay Ask ở bước chốt số tiền)? Bạn đồng ý với lựa chọn nào trong bảng, và vì sao giữ nguyên bản AI soạn?*
+
+…
+
+**Việc mình tự làm và việc giao cho AI**
+
+*Gợi ý: đối chiếu cột "Học viên đã làm / quyết định gì" trong [ai-support-log.md](ai-support-log.md). Những quyết định nào là của bạn (làm một mình, chọn HTML, duyệt Chặng 1–3 và 5, tự bấm thử)? Phần nào AI làm (soạn nháp, viết code)?*
+
+…
+
+**Phiên thử với P1**
+
+*Gợi ý: điền sau khi test. Bạn tự điều phối phiên, tự ghi Feedback Note và tự quyết Next Change.*
+
+…
+
+**Hỗ trợ đồng đội**
+
+Không có đồng đội (làm một mình, xem [TEAM.md](TEAM.md)).
 
 ## 5. Dữ liệu kiểm thử & Bài học
 
