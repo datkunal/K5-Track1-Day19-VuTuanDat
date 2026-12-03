@@ -139,7 +139,7 @@ Mọi "kết quả AI" là **canned output** viết sẵn trong code. Không g�
 | Visible recovery | Sửa, Huỷ, Quay lại, Tự nhập tay, Hoàn tác (C) |
 | Reset path | Nút "↺ Về đầu (người điều phối)" (có hỏi xác nhận khi đang dở) và màn kết thúc |
 
-**Kiểm tra chéo nội bộ:** vì làm một mình, không có đồng đội bấm chéo. Thay vào đó đã chạy một kịch bản bấm tự động bằng trình duyệt headless qua trọn A → B → C, các nhánh trùng tên, thiếu người nhận, hẹn nhắc, bỏ qua rồi hoàn tác. Kết quả: không có lỗi JavaScript. Đây **không** phải kiểm thử với người dùng. Gate 4 ("người lạ tự làm được") chỉ biết được sau phiên với P1.
+**Kiểm tra chéo nội bộ:** vì làm một mình, không có đồng đội bấm chéo. Thay vào đó đã chạy một kịch bản bấm tự động bằng trình duyệt headless qua trọn A → B → C, các nhánh trùng tên, thiếu người nhận, hẹn nhắc, bỏ qua rồi hoàn tác. Kết quả: không có lỗi JavaScript. Sau đó học viên tự bấm thử cả 3 option trên trình duyệt, không cần sửa gì. Đây **không** phải kiểm thử với người dùng. Gate 4 ("người lạ tự làm được") chỉ biết được sau phiên với P1.
 
 ### 4.1 Prototype Annotation (chỉ người điều phối đọc)
 
